@@ -1,6 +1,6 @@
 # Codruț Stancu, PhD
 
-## Principal Researcher, _[Oracle Labs](http://labs.oracle.com/)_
+## Consulting Researcher, _[Oracle Labs](http://labs.oracle.com/)_
 
 ### Bio
 
@@ -51,9 +51,10 @@ My research interests are in the area of Programming Languages Design and Implem
 - B.S. in Computer Science, [University of Craiova, Romania](http://software.ucv.ro/en/), _2005 - 2009_
 
 
-### Professional
+### Professional Experience
 
-- Researcher, [Oracle Labs](http://labs.oracle.com/), _Redwood City, CA, since July 2015_
+- Consulting Researcher, [Oracle Labs](http://labs.oracle.com/), _Zürich, Switzerland, since 2025_
+- Principal Researcher, [Oracle Labs](http://labs.oracle.com/), _Redwood City, CA / Zürich, Switzerland, 2015-2025_
 - Research Assistant, [Oracle Labs](http://labs.oracle.com/), _Redwood City, CA, 2013-2015_
 - Research Engineer Intern, [Mozilla Labs](http://mozillalabs.com/), _Mountain View, CA, Summer 2012_
 - Software Engineer, [Caphyon Ltd.](http://www.caphyon.com/), _Craiova, Romania, 2009-2010_
