@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codruț Stancu — Curriculum Vitae</title>
+<link rel="stylesheet" href="media/fonts.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#19293d;background:#e8eaea;font:11pt/1.46 DM,Arial,sans-serif}
+main{position:relative;margin:15px auto;width:210mm;height:297mm;background:white;padding:16mm 18mm 17mm;break-after:page}
+main:last-child{break-after:auto}
+h1,h2,h3,p,ul{margin:0}
+h1{font:700 32pt/1.15 Grotesk,Arial,sans-serif;letter-spacing:-1.4pt}
+h1 span{font-size:15pt;letter-spacing:-.2pt}
+.lead{font-size:15pt;letter-spacing:-.4pt;color:#00685e;margin:3pt 0 9pt}
+a{color:#00685e;text-underline-offset:2px;text-decoration-thickness:.55pt}
+.links,footer,.running,h3{display:flex;align-items:baseline;justify-content:space-between;gap:8pt}
+.links{font-size:9.8pt}
+.links a,.running a,footer a{text-decoration:none}
+h2{font:700 16pt/1.22 Grotesk,Arial,sans-serif;letter-spacing:-.4pt;margin:17pt 0 10pt;border-bottom:1pt solid #19293d;padding-bottom:4pt}
+h3{font-size:11.7pt;line-height:1.35;letter-spacing:-.15pt;margin:12pt 0 4pt}
+.date-place{display:flex;align-items:baseline;gap:4pt;white-space:nowrap}
+.location{font:8pt/1.4 DM,Arial,sans-serif;color:#78858a;letter-spacing:0}
+h3 a.institution{color:inherit;text-decoration-color:#aeb9bd;text-decoration-thickness:.35pt}
+time,.tag,footer,.running{font:9.2pt/1.4 Mono,monospace;color:#00685e;letter-spacing:-.1pt}
+time{white-space:nowrap}
+ul{padding:0 0 0 13pt}
+li{padding-left:2pt;margin-top:4pt}
+li::marker{color:#00685e}
+p,li{color:#28394b}
+p+p{margin-top:5pt}
+main:last-child h3{margin-top:10pt}
+footer{position:absolute;left:18mm;right:18mm;bottom:11mm;padding-top:6pt;border-top:.65pt solid #b7c5c6}
+.running{padding-bottom:3pt;font-size:10pt}
+.entry{margin:10pt 0 0}
+.entry b{font-size:11.3pt;color:#172638}
+.entry p{font-size:10.4pt;margin:2pt 0 0}
+.tag{margin-right:8pt}
+@media print{main{margin:0}body{background:#fff}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Codruț Stancu, <span>PhD</span></h1>
+    <p class="lead">Compilers &amp; Runtime Systems · GraalVM Native Image</p>
+    <div class="links"><span>Zürich, Switzerland</span><a href="mailto:codrut.stancu@oracle.com">codrut.stancu@oracle.com</a><a href="https://codrutstancu.com/">codrutstancu.com</a><a href="https://github.com/cstancu">github.com/cstancu</a></div>
+  </header>
+  <section>
+    <h2>Experience</h2>
+    <h3><span><a class="institution" href="https://apexapps.oracle.com/pls/apex/r/labs/labs/intro">Oracle Labs</a> · Consulting Researcher</span> <span class="date-place"><time>Feb 2025 – present</time><span class="location">Zürich, Switzerland</span></span></h3>
+    <p>I lead development of GraalVM Native Image’s program analysis engine and <a href="https://github.com/oracle/graal/issues/7626">layered images</a>. I work on what the compiler can safely assume when part of the program is still unknown.</p>
+    <ul>
+      <li>Redesigned the static analysis to handle a partially open world. A library can be analyzed in one layer and extended by application code in a later layer.</li>
+      <li>Work with the <a href="https://github.com/oracle/graal/issues/11327">Project Crema</a> team to apply the same analysis to dynamic class loading.</li>
+      <li>Improve Native Image performance, stability and security, and work with the GraalOS team on integration with its lightweight virtualization platform.</li>
+    </ul>
+    <h3>Oracle Labs · Principal Researcher <span class="date-place"><time>Jul 2015 – Jan 2025</time><span class="location">Redwood City, CA, USA / Zürich, Switzerland</span></span></h3>
+    <ul>
+      <li>Led the design and implementation of the points-to analysis engine that identifies reachable code and types during Native Image builds.</li>
+      <li>Co-designed and implemented saturation in the points-to analysis engine. It reduced build times for large applications by limiting the propagation of type information where it added little precision.</li>
+      <li>Designed a build-time shadow heap to prevent unintended objects from entering the image heap.</li>
+      <li>Contributed to build-time application initialization and compiler optimizations. Began work on layered images and support for dynamic class loading.</li>
+    </ul>
+    <h3>Oracle Labs · Research Assistant <span class="date-place"><time>Jun 2013 – Jun 2015</time><span class="location">Redwood City, CA, USA</span></span></h3>
+    <p>Developed a points-to analysis from an early prototype as part of my PhD. Compared its predictions with runtime profiles and used the analysis to study memory management for Java.</p>
+    <h3><span><a class="institution" href="https://uci.edu/">UC Irvine</a> · Graduate Student Researcher</span><span class="date-place"><time>Sep 2010 – Jun 2015</time><span class="location">Irvine, CA, USA</span></span></h3>
+    <p>Studied video decoding on embedded systems with hybrid memories, then worked on combining region allocation with garbage collection under <a href="https://www.michaelfranz.com/">Michael Franz</a>.</p>
+    <h3><span><a class="institution" href="https://www.mozilla.org/en-US/">Mozilla</a> · Research Engineer Intern</span> <span class="date-place"><time>Jul – Sep 2012</time><span class="location">Mountain View, CA, USA</span></span></h3>
+    <p>Worked on type inference for <a href="https://github.com/mozilla/shumway">Shumway</a>, an ActionScript virtual machine written in JavaScript.</p>
+    <h3>Earlier software engineering roles <time>2007 – 2010</time></h3>
+    <p>Caphyon (2009–2010) and IT Six Global Services (2007–2009), Craiova, Romania.</p>
+  </section>
+  <footer><a href="https://codrutstancu.com/">codrutstancu.com</a><span>01 / 02</span></footer>
+</main>
+<main>
+  <div class="running"><span>Codruț Stancu</span><a href="https://www.linkedin.com/in/codrutstancu/">linkedin.com/in/codrutstancu</a></div>
+  <section>
+    <h2>Selected publications</h2>
+    <div class="entry"><b><a href="https://doi.org/10.1145/3696443.3708932">SkipFlow: Improving the Precision of Points-to Analysis using Primitive Values and Predicate Edges</a></b>
+    <p><span class="tag">CGO 2025</span>David Kozak, Codrut Stancu, Tomáš Vojnar, Christian Wimmer</p></div>
+    <div class="entry"><b><a href="https://doi.org/10.1145/3656417">Scaling Type-Based Points-to Analysis with Saturation</a></b>
+    <p><span class="tag">PLDI 2024</span>Christian Wimmer, Codrut Stancu, David Kozak, Thomas Würthinger</p></div>
+    <div class="entry"><b><a href="https://doi.org/10.1145/3650212.3680306">Finding Cuts in Static Analysis Graphs to Debloat Software</a></b>
+    <p><span class="tag">ISSTA 2024</span>Christoph Blumschein, Fabio Niephaus, Codrut Stancu, Christian Wimmer, Jens Lincke, Robert Hirschfeld</p></div>
+    <div class="entry"><b><a href="https://doi.org/10.1145/3360610">Initialize once, start fast: application initialization at build time</a></b>
+    <p><span class="tag">OOPSLA 2019</span>Christian Wimmer, Codrut Stancu, Peter Hofer, Vojin Jovanovic, Paul Wögerer, Peter B. Kessler, Oleg Pliss, Thomas Würthinger</p></div>
+    <div class="entry"><b><a href="https://doi.org/10.1145/2754169.2754185">Safe and Efficient Hybrid Memory Management for Java</a></b>
+    <p><span class="tag">ISMM 2015</span>Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz</p></div>
+    <p style="margin-top:10pt"><a href="https://codrutstancu.com/#peer-reviewed-publications">Full list of publications and recorded talks</a></p>
+  </section>
+  <section>
+    <h2>Writing, talks and service</h2>
+    <h3><a href="https://medium.com/graalvm/a-smaller-attack-surface-with-graalvm-native-image-6eed57bbde4d">A Smaller Attack Surface With GraalVM Native Image</a> <time>GraalVM · 2026</time></h3>
+    <p>How closed-world compilation and restrictions on dynamic access can break vulnerability chains in widely used libraries.</p>
+    <h3><a href="https://www.youtube.com/watch?v=cJ7ldLgQJ0E">Scaling Type-Based Points-to Analysis with Saturation</a> <time>PLDI · 2024</time></h3>
+    <p>I presented our work on scaling points-to analysis to applications with hundreds of thousands of reachable methods.</p>
+    <h3><a href="https://pldi26.sigplan.org/committee/pldi-2026-papers-pldi-review-committee">Review Committee member, Research Papers</a> <time>PLDI · 2026</time></h3>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <h3><span><a class="institution" href="https://uci.edu/">University of California, Irvine</a> · PhD in Computer Science</span> <time>2015</time></h3>
+    <p>Dissertation · <a href="https://escholarship.org/uc/item/2kv6w8m4">Safe and Efficient Hybrid Memory Management for Java</a><br>Advisor · <a href="https://www.michaelfranz.com/">Michael Franz</a> &nbsp; · &nbsp; Chair’s Fellowship, 2010–2013</p>
+    <h3><span><a class="institution" href="https://uci.edu/">University of California, Irvine</a> · MS in Computer Science</span> <time>2013</time></h3>
+    <h3><span><a class="institution" href="https://ace.ucv.ro/">University of Craiova</a> · BS in Computer Science</span> <time>2009</time></h3>
+    <p>Thesis · KD Tree Acceleration Structure &nbsp; · &nbsp; CUDA<br>Erasmus visiting student · <a href="https://www.unibo.it/en">University of Bologna</a>, Italy</p>
+  </section>
+  <footer><a href="https://codrutstancu.com/">codrutstancu.com</a><span>02 / 02</span></footer>
+</main>
+</body>
+</html>

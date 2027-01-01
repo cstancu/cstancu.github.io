@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codruț Stancu — Compilers &amp; Runtime Systems</title>
+<meta name="description" content="I work on compilers and runtime systems at Oracle in Zürich. My focus is the program analysis engine in GraalVM Native Image.">
+<link rel="canonical" href="https://codrutstancu.com/">
+<link rel="stylesheet" href="media/fonts.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<a class="skip" href="#bio">Skip to content</a>
+<header>
+  <a href="#top" class="home">codrutstancu<span>.com</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#peer-reviewed-publications">Publications</a>
+  <a class="cv" href="Codrut-Stancu-CV.pdf" target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)">CV <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 15L15 5M6 5H15V14"/></svg></a></nav>
+</header>
+<main>
+  <section id="bio">
+    <div class="intro" id="codruț-stancu-phd">
+      <h1>Codruț Stancu</h1>
+      <p class="role">Building Compilers &amp; Runtime Systems</p>
+    </div>
+    <img src="media/codrut-stancu.jpg" alt="Codruț Stancu" width="460" height="460">
+    <div class="details" id="consulting-researcher-oracle-labs">
+      <p>I work on <a href="https://www.graalvm.org/latest/reference-manual/native-image/">GraalVM Native Image</a> at Oracle in Zürich. I lead the development of its program analysis engine and layered images.</p>
+      <p>I’m interested in how much we can learn about a program before we run it, and what a compiler can do with that information.</p>
+      <div class="links"><a href="mailto:codrut.stancu@oracle.com">Email</a><a href="https://github.com/cstancu">GitHub</a><a href="https://www.linkedin.com/in/codrutstancu/">LinkedIn</a></div>
+    </div>
+  </section>
+  <section id="work">
+    <h2>Selected work</h2>
+    <article>
+      <span class="meta">Project</span>
+      <div><h3><a href="https://github.com/oracle/graal/blob/master/substratevm/src/com.oracle.graal.pointsto/src/com/oracle/graal/pointsto/PointsToAnalysis.java">The GraalVM Native Image program analysis engine</a></h3>
+      <p>Which methods can a virtual call reach if we haven’t seen all the subclasses yet? I extended Native Image’s points-to analysis to handle a partially open world. With <a href="https://github.com/oracle/graal/issues/7626">layered images</a>, a new subclass can appear in a later layer. With <a href="https://github.com/oracle/graal/issues/11327">Project Crema</a>, it can be loaded at run time.</p></div>
+    </article>
+    <article>
+      <span class="meta">Article</span>
+      <div><h3><a href="https://medium.com/graalvm/a-smaller-attack-surface-with-graalvm-native-image-6eed57bbde4d">A smaller attack surface with GraalVM Native Image</a></h3>
+      <p>A JSON request meant to set someone’s name wipes a file. In the native executable, both bugs survive, but so does the file. Closed-world analysis breaks the attack chain.</p></div>
+    </article>
+    <article>
+      <span class="meta">PLDI 2024</span>
+      <div><h3><a href="https://www.youtube.com/watch?v=cJ7ldLgQJ0E">Scaling type-based points-to analysis with saturation</a></h3>
+      <p>Some variables can point to objects of so many types that tracking each type buys us very little. In this talk I explain when we can stop and how much work that saves.</p></div>
+    </article>
+  </section>
+  <section id="peer-reviewed-publications">
+    <h2>Publications</h2>
+    <!-- Papers in reverse chronological order. Keep published PDF URLs stable. -->
+    <article>
+      <span class="meta">CGO 2025</span>
+      <div><h3><a href="https://dl.acm.org/doi/pdf/10.1145/3696443.3708932">SkipFlow: Improving the Precision of Points-to Analysis using Primitive Values and Predicate Edges</a></h3>
+      <p>David Kozak, Codrut Stancu, Tomáš Vojnar, Christian Wimmer</p>
+      <div class="refs"><a href="https://dl.acm.org/doi/pdf/10.1145/3696443.3708932">PDF</a><a href="https://doi.org/10.1145/3696443.3708932">DOI</a></div></div>
+    </article>
+    <article>
+      <span class="meta">ISSTA 2024</span>
+      <div><h3><a href="https://codrutstancu.com/papers/issta24main-p124-p-85f6731c5b-78970-submitted.pdf">Finding Cuts in Static Analysis Graphs to Debloat Software</a></h3>
+      <p>Christoph Blumschein, Fabio Niephaus, Codrut Stancu, Christian Wimmer, Jens Lincke, and Robert Hirschfeld</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/issta24main-p124-p-85f6731c5b-78970-submitted.pdf">PDF</a><a href="https://doi.org/10.1145/3650212.3680306">DOI</a></div></div>
+    </article>
+    <article>
+      <span class="meta">PLDI 2024</span>
+      <div><h3><a href="https://codrutstancu.com/papers/pldi24main-p251-p-89d83f7443-75213-final.pdf">Scaling Type-Based Points-to Analysis with Saturation</a></h3>
+      <p>Christian Wimmer, Codrut Stancu, David Kozak, and Thomas Würthinger</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/pldi24main-p251-p-89d83f7443-75213-final.pdf">PDF</a><a href="https://doi.org/10.1145/3656417">DOI</a><a href="https://www.youtube.com/watch?v=cJ7ldLgQJ0E">Talk by Codrut Stancu</a></div></div>
+    </article>
+    <article>
+      <span class="meta">MPLR 2023</span>
+      <div><h3><a href="https://codrutstancu.com/papers/3617651.3622980.pdf">Comparing Rapid Type Analysis with Points-To Analysis in GraalVM Native Image</a></h3>
+      <p>David Kozak, Vojin Jovanovic, Codrut Stancu, Tomáš Vojnar, and Christian Wimmer</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/3617651.3622980.pdf">PDF</a><a href="https://doi.org/10.1145/3617651.3622980">DOI</a><a href="https://www.youtube.com/watch?v=yJierMrYF3s">Talk by David Kozak</a></div></div>
+    </article>
+    <article>
+      <span class="meta">OOPSLA 2019</span>
+      <div><h3><a href="https://codrutstancu.com/papers/3360610.pdf">Initialize once, start fast: application initialization at build time</a></h3>
+      <p>Christian Wimmer, Codrut Stancu, Peter Hofer, Vojin Jovanovic, Paul Wögerer, Peter B. Kessler, Oleg Pliss, and Thomas Würthinger</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/3360610.pdf">PDF</a><a href="https://doi.org/10.1145/3360610">DOI</a><a href="https://www.youtube.com/watch?v=L6cGWDd3ZJc">Talk by Christian Wimmer</a></div></div>
+    </article>
+    <article>
+      <span class="meta">ISMM 2015</span>
+      <div><h3><a href="https://codrutstancu.com/papers/p81-stancu.pdf">Safe and Efficient Hybrid Memory Management for Java</a></h3>
+      <p>Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/p81-stancu.pdf">PDF</a><a href="https://doi.org/10.1145/2754169.2754185">DOI</a><a href="https://www.youtube.com/watch?v=3JphI1Z0MTk">Talk by Christian Wimmer</a></div></div>
+    </article>
+    <article>
+      <span class="meta">PPPJ 2014</span>
+      <div><h3><a href="https://codrutstancu.com/papers/p157-stancu.pdf">Comparing Points-to Static Analysis with Runtime Recorded Profiling Data</a></h3>
+      <p>Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/p157-stancu.pdf">PDF</a><a href="https://doi.org/10.1145/2647508.2647524">DOI</a></div></div>
+    </article>
+    <article>
+      <span class="meta">ESTIMedia 2012</span>
+      <div><h3><a href="https://codrutstancu.com/papers/06507022.pdf">AVid: Annotation Driven Video Decoding for Hybrid Memories</a></h3>
+      <p>Codrut Stancu, Luis Bathen, Nikil Dutt, Alex Nicolau</p>
+      <div class="refs"><a href="https://codrutstancu.com/papers/06507022.pdf">PDF</a><a href="https://doi.org/10.1109/ESTIMedia.2012.6507022">DOI</a></div></div>
+    </article>
+  </section>
+  <section id="education">
+    <h2>Earlier work</h2>
+    <p id="professional-experience">The points-to analysis in Native Image grew out of my work at <a href="https://apexapps.oracle.com/pls/apex/r/labs/labs/intro">Oracle Labs</a> during my PhD at <a href="https://uci.edu/">UC Irvine</a>, where I worked with <a href="https://www.michaelfranz.com/">Michael Franz</a>. My <a href="https://escholarship.org/uc/item/2kv6w8m4">dissertation</a> explored how to combine region allocation and garbage collection in Java.</p>
+    <p>At <a href="https://www.mozilla.org/en-US/">Mozilla</a>, I worked on type inference for <a href="https://github.com/mozilla/shumway">Shumway</a>, an ActionScript virtual machine written in JavaScript.</p>
+    <p><a href="Codrut-Stancu-CV.pdf" target="_blank" rel="noopener" aria-label="View my CV (PDF), opens in a new tab">View my CV (PDF)</a></p>
+  </section>
+</main>
+<footer><a href="mailto:codrut.stancu@oracle.com">codrut.stancu@oracle.com</a><a class="up" href="#top">Back to top</a></footer>
+</body>
+</html>

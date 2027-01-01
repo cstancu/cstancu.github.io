@@ -1,61 +1,69 @@
-# Codruț Stancu, PhD
+# Codruț Stancu
 
-## Consulting Researcher, _[Oracle Labs](http://labs.oracle.com/)_
+**Building Compilers & Runtime Systems**
 
-### Bio
+I work on [GraalVM Native Image](https://www.graalvm.org/latest/reference-manual/native-image/) at Oracle in Zürich. I lead the development of its program analysis engine and layered images.
 
-I am a Researcher at [Oracle Labs](http://labs.oracle.com), working on program analysis and optimization techniques.
-I received my PhD from the [University of California, Irvine](http://uci.edu), working under the guidance of [Prof. Michael Franz](http://www.michaelfranz.com) in his [Secure Systems and Software Laboratory](http://www.ssllab.org).
+I’m interested in how much we can learn about a program before we run it, and what a compiler can do with that information.
 
-My research interests are in the area of Programming Languages Design and Implementation with a focus on Program Analysis. I am currently a core contributor of [GraalVM](https://github.com/oracle/graal).
+[codrutstancu.com](https://codrutstancu.com/) · [CV (PDF)](https://codrutstancu.com/Codrut-Stancu-CV.pdf) · [Email](mailto:codrut.stancu@oracle.com) · [GitHub](https://github.com/cstancu) · [LinkedIn](https://www.linkedin.com/in/codrutstancu/)
 
-### Peer Reviewed Publications
+## Selected work
 
-- David Kozak, Codrut Stancu, Tomáš Vojnar, Christian Wimmer: [_SkipFlow: Improving the Precision of Points-to Analysis using Primitive Values and Predicate Edges_](https://dl.acm.org/doi/pdf/10.1145/3696443.3708932). In _Proceedings of the ACM/IEEE International Symposium on Code Generation and Optimization (CGO)_. ACM Press, 2025. [doi:10.1145/3696443.3708932](https://doi.org/10.1145/3696443.3708932)
+### [The GraalVM Native Image program analysis engine](https://github.com/oracle/graal/blob/master/substratevm/src/com.oracle.graal.pointsto/src/com/oracle/graal/pointsto/PointsToAnalysis.java) · Project
 
-- Christoph Blumschein, Fabio Niephaus, Codrut Stancu, Christian Wimmer, Jens Lincke, and Robert Hirschfeld: [_Finding Cuts in Static Analysis Graphs to Debloat Software_](papers/issta24main-p124-p-85f6731c5b-78970-submitted.pdf). In _Proceedings of the ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)_. ACM Press, 2024. [doi:10.1145/3650212.3680306](https://dl.acm.org/doi/10.1145/3650212.3680306)
+Which methods can a virtual call reach if we haven’t seen all the subclasses yet? I extended Native Image’s points-to analysis to handle a partially open world. With [layered images](https://github.com/oracle/graal/issues/7626), a new subclass can appear in a later layer. With [Project Crema](https://github.com/oracle/graal/issues/11327), it can be loaded at run time.
 
-- Christian Wimmer, Codrut Stancu, David Kozak, and Thomas Würthinger: [_Scaling Type-Based Points-to Analysis with Saturation_](papers/pldi24main-p251-p-89d83f7443-75213-final.pdf). In _Proceedings of the ACM SIGPLAN International Conference on Programming Languages Design and Implementation (PLDI)_. ACM Press, 2024. [doi:10.1145/3656417](https://dl.acm.org/doi/10.1145/3656417)
-  - [Presentation by Codrut Stancu at PLDI 2024](https://www.youtube.com/watch?v=cJ7ldLgQJ0E)
+### [A smaller attack surface with GraalVM Native Image](https://medium.com/graalvm/a-smaller-attack-surface-with-graalvm-native-image-6eed57bbde4d) · Article
 
-- David Kozak, Vojin Jovanovic, Codrut Stancu, Tomáš Vojnar, and Christian Wimmer: [_Comparing Rapid Type Analysis with Points-To Analysis in GraalVM Native Image_](papers/3617651.3622980.pdf). In _Proceedings of the ACM SIGPLAN International Conference on Managed Programming Languages and Runtimes (MPLR)_, pages 129–142. ACM Press, 2023. [doi:10.1145/3617651.3622980](https://doi.org/10.1145/3617651.3622980)
-  - [Presentation by David Kozak at MPLR 2023](https://www.youtube.com/watch?v=yJierMrYF3s)
+A JSON request meant to set someone’s name wipes a file. In the native executable, both bugs survive, but so does the file. Closed-world analysis breaks the attack chain.
 
-- Christian Wimmer, Codrut Stancu, Peter Hofer, Vojin Jovanovic, Paul Wögerer, Peter B. Kessler, Oleg Pliss, and Thomas Würthinger: _[Initialize once, start fast: application initialization at build time.](papers/3360610.pdf)_. In _Proceedings of the ACM on Programming Languages_ (OOPSLA), Article 184, ACM Press, 2019. [doi:10.1145/3360610](https://doi.org/10.1145/3360610)
-  - [Presentation by Christian Wimmer at OOPSLA 2019](https://www.youtube.com/watch?v=L6cGWDd3ZJc)
+### [Scaling type-based points-to analysis with saturation](https://www.youtube.com/watch?v=cJ7ldLgQJ0E) · PLDI 2024
 
-- Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz: _[Safe and Efficient Hybrid Memory Management for Java](papers/p81-stancu.pdf)_. In _Proceedings of the International Symposium on Memory Management_ (ISMM), pages 81–92. ACM Press, 2015. [doi:10.1145/2754169.2754185](http://dx.doi.org/10.1145/2754169.2754185)
-  - [Presentation by Christian Wimmer at JVMLS 2015](https://www.youtube.com/watch?v=3JphI1Z0MTk)
+Some variables can point to objects of so many types that tracking each type buys us very little. In this talk I explain when we can stop and how much work that saves.
 
-- Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz: _[Comparing Points-to Static Analysis with Runtime Recorded Profiling Data](papers/p157-stancu.pdf)_. In _Proceedings of the International Conference on Principles and Practices of Programming on the Java Platform: Virtual Machines, Languages, and Tools_ (PPPJ), pages 157–168. ACM Press, 2014. [doi:10.1145/2647508.2647524](http://dx.doi.org/10.1145/2647508.2647524)
+## Publications
 
-- Codrut Stancu, Luis Bathen, Nikil Dutt, Alex Nicolau: _[AVid: Annotation Driven Video Decoding for Hybrid Memories](papers/06507022.pdf)_. In _Proceedings of the 10th Symposium on Embedded Systems for Real-time Multimedia_ (ESTIMedia), pages 2–11. IEEE, 2012. [doi:10.1109/ESTIMedia.2012.6507022](http://dx.doi.org/10.1109/ESTIMedia.2012.6507022)
+**[SkipFlow: Improving the Precision of Points-to Analysis using Primitive Values and Predicate Edges](https://dl.acm.org/doi/pdf/10.1145/3696443.3708932)**\
+David Kozak, Codrut Stancu, Tomáš Vojnar, Christian Wimmer\
+*CGO 2025* · [PDF](https://dl.acm.org/doi/pdf/10.1145/3696443.3708932) · [DOI](https://doi.org/10.1145/3696443.3708932)
 
-### Workshops
+**[Finding Cuts in Static Analysis Graphs to Debloat Software](https://codrutstancu.com/papers/issta24main-p124-p-85f6731c5b-78970-submitted.pdf)**\
+Christoph Blumschein, Fabio Niephaus, Codrut Stancu, Christian Wimmer, Jens Lincke, and Robert Hirschfeld\
+*ISSTA 2024* · [PDF](https://codrutstancu.com/papers/issta24main-p124-p-85f6731c5b-78970-submitted.pdf) · [DOI](https://doi.org/10.1145/3650212.3680306)
 
-- Hybrid Memory Management for Java; [The SoCal Programing Languages and Systems Workshop](http://socalpls.org/); Presentation; University of California, San Diego; December 2014.
+**[Scaling Type-Based Points-to Analysis with Saturation](https://codrutstancu.com/papers/pldi24main-p251-p-89d83f7443-75213-final.pdf)**\
+Christian Wimmer, Codrut Stancu, David Kozak, and Thomas Würthinger\
+*PLDI 2024* · [PDF](https://codrutstancu.com/papers/pldi24main-p251-p-89d83f7443-75213-final.pdf) · [DOI](https://doi.org/10.1145/3656417) · [Talk by Codrut Stancu](https://www.youtube.com/watch?v=cJ7ldLgQJ0E)
 
-- Exploiting Variability for Processor/Memory Power Savings; [Variability Expedition NSF Site Visit](http://www.variability.org); Poster Presentation; University of California, San Diego; October 2011
+**[Comparing Rapid Type Analysis with Points-To Analysis in GraalVM Native Image](https://codrutstancu.com/papers/3617651.3622980.pdf)**\
+David Kozak, Vojin Jovanovic, Codrut Stancu, Tomáš Vojnar, and Christian Wimmer\
+*MPLR 2023* · [PDF](https://codrutstancu.com/papers/3617651.3622980.pdf) · [DOI](https://doi.org/10.1145/3617651.3622980) · [Talk by David Kozak](https://www.youtube.com/watch?v=yJierMrYF3s)
 
-### Awards and Honors
+**[Initialize once, start fast: application initialization at build time](https://codrutstancu.com/papers/3360610.pdf)**\
+Christian Wimmer, Codrut Stancu, Peter Hofer, Vojin Jovanovic, Paul Wögerer, Peter B. Kessler, Oleg Pliss, and Thomas Würthinger\
+*OOPSLA 2019* · [PDF](https://codrutstancu.com/papers/3360610.pdf) · [DOI](https://doi.org/10.1145/3360610) · [Talk by Christian Wimmer](https://www.youtube.com/watch?v=L6cGWDd3ZJc)
 
-- Donald Bren School of Information and Computer Science, Chair's Fellowship, 2010-2013
-- Erasmus Mundus Scholarship, University of Bologna, 2009
+**[Safe and Efficient Hybrid Memory Management for Java](https://codrutstancu.com/papers/p81-stancu.pdf)**\
+Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz\
+*ISMM 2015* · [PDF](https://codrutstancu.com/papers/p81-stancu.pdf) · [DOI](https://doi.org/10.1145/2754169.2754185) · [Talk by Christian Wimmer](https://www.youtube.com/watch?v=3JphI1Z0MTk)
 
-### Education
+**[Comparing Points-to Static Analysis with Runtime Recorded Profiling Data](https://codrutstancu.com/papers/p157-stancu.pdf)**\
+Codrut Stancu, Christian Wimmer, Stefan Brunthaler, Per Larsen, Michael Franz\
+*PPPJ 2014* · [PDF](https://codrutstancu.com/papers/p157-stancu.pdf) · [DOI](https://doi.org/10.1145/2647508.2647524)
 
-- Ph.D. in Computer Science (Systems Software), [University of California, Irvine](http://uci.edu/), _2010 - 2015, Advisor: [Michael Franz](http://www.michaelfranz.com/)_
+**[AVid: Annotation Driven Video Decoding for Hybrid Memories](https://codrutstancu.com/papers/06507022.pdf)**\
+Codrut Stancu, Luis Bathen, Nikil Dutt, Alex Nicolau\
+*ESTIMedia 2012* · [PDF](https://codrutstancu.com/papers/06507022.pdf) · [DOI](https://doi.org/10.1109/ESTIMedia.2012.6507022)
 
-- M.S. in Computer Science (Systems Software), [University of California, Irvine](http://uci.edu/), _2010 - 2012, Advisors: [Nikil Dutt](http://www.ics.uci.edu/~dutt/) & [Alex Nicolau](http://www.ics.uci.edu/~nicolau/)_
+## Earlier work
 
-- B.S. in Computer Science, [University of Craiova, Romania](http://software.ucv.ro/en/), _2005 - 2009_
+The points-to analysis in Native Image grew out of my work at [Oracle Labs](https://apexapps.oracle.com/pls/apex/r/labs/labs/intro) during my PhD at [UC Irvine](https://uci.edu/), where I worked with [Michael Franz](https://www.michaelfranz.com/). My [dissertation](https://escholarship.org/uc/item/2kv6w8m4) explored how to combine region allocation and garbage collection in Java.
 
+At [Mozilla](https://www.mozilla.org/en-US/), I worked on type inference for [Shumway](https://github.com/mozilla/shumway), an ActionScript virtual machine written in JavaScript.
 
-### Professional Experience
+[View my CV (PDF)](https://codrutstancu.com/Codrut-Stancu-CV.pdf)
 
-- Consulting Researcher, [Oracle Labs](http://labs.oracle.com/), _Zürich, Switzerland, since 2025_
-- Principal Researcher, [Oracle Labs](http://labs.oracle.com/), _Redwood City, CA / Zürich, Switzerland, 2015-2025_
-- Research Assistant, [Oracle Labs](http://labs.oracle.com/), _Redwood City, CA, 2013-2015_
-- Research Engineer Intern, [Mozilla Labs](http://mozillalabs.com/), _Mountain View, CA, Summer 2012_
-- Software Engineer, [Caphyon Ltd.](http://www.caphyon.com/), _Craiova, Romania, 2009-2010_
-- Software Engineer, [IT Six Global Services](https://www.itsix.com/), _Craiova, Romania, 2007-2009_
+---
+
+[codrut.stancu@oracle.com](mailto:codrut.stancu@oracle.com) · [Site maintenance](BUILD.md)
